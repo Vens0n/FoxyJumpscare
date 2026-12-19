@@ -7,7 +7,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback
 import net.minecraft.client.MinecraftClient
 import net.minecraft.client.gui.DrawContext
 import net.minecraft.client.sound.PositionedSoundInstance
-import net.minecraft.text.Text
 import net.minecraft.util.Identifier
 import kotlin.math.floor
 
@@ -29,7 +28,7 @@ class FoxyjumpscareClient : ClientModInitializer {
     override fun onInitializeClient() {
 
         // Actually Randomize when the jumpscare happens
-        ClientTickEvents.END_CLIENT_TICK.register(ClientTickEvents.EndTick { client ->
+        ClientTickEvents.END_CLIENT_TICK.register(ClientTickEvents.EndTick {
             println("Tick")
             if ((1..200000).random() == 1) { // 1 in 10,000 Chance every second  (Hopefully my math is right)
                 println("Tock")
@@ -40,17 +39,16 @@ class FoxyjumpscareClient : ClientModInitializer {
 
         for (i in 1..<frameammount) {
             frames += Identifier("foxyjumpscare", "$filepath$i.png")
-            MinecraftClient.getInstance().player?.sendMessage(Text.literal("Printing frame $i"), false)
         }
 
         HudRenderCallback.EVENT.register(HudRenderCallback { drawContext, tickDelta ->
             if (jumpscaring) {
-                doJumpscare(drawContext, tickDelta)
+                doJumpscare(drawContext)
             }
         })
     }
 
-    private fun doJumpscare(context: DrawContext, tickDelta: Float) {
+    private fun doJumpscare(context: DrawContext) {
         val client = MinecraftClient.getInstance()
 
 
@@ -65,7 +63,7 @@ class FoxyjumpscareClient : ClientModInitializer {
             )
         }
 
-        var elapsedSeconds = (System.currentTimeMillis() - startTimeMil) / 1000.0
+        val elapsedSeconds = (System.currentTimeMillis() - startTimeMil) / 1000.0
         var frameToDraw = floor((elapsedSeconds * 20)).toInt()
 
         // Fallback if all the frames have played
