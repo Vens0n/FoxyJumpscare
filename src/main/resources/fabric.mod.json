@@ -3,11 +3,11 @@
   "id": "randomjumpscare",
   "version": "${version}",
   "name": "RandomJumpscare",
-  "description": "",
-  "authors": [],
+  "description": "Simple mod to forget you ever installed.",
+  "authors": ["Venson"],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/randomjumpscare/icon.png",
+  "icon": "assets/foxyjumpscare/icon.png",
   "environment": "client",
   "entrypoints": {
     "fabric-datagen": [
