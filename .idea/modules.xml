@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FoxyJumpscare.iml" filepath="$PROJECT_DIR$/.idea/modules/FoxyJumpscare.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/FoxyJumpscare.client.iml" filepath="$PROJECT_DIR$/.idea/modules/FoxyJumpscare.client.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/FoxyJumpscare.main.iml" filepath="$PROJECT_DIR$/.idea/modules/FoxyJumpscare.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/FoxyJumpscare.test.iml" filepath="$PROJECT_DIR$/.idea/modules/FoxyJumpscare.test.iml" />

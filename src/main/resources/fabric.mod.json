@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "id": "foxyjumpscare",
+  "id": "randomjumpscare",
   "version": "${version}",
-  "name": "FoxyJumpscare",
+  "name": "RandomJumpscare",
   "description": "",
   "authors": [],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/foxyjumpscare/icon.png",
+  "icon": "assets/randomjumpscare/icon.png",
   "environment": "client",
   "entrypoints": {
     "fabric-datagen": [
-      "foxx.venson.foxyjumpscare.client.FoxyjumpscareDataGenerator"
+      "foxx.venson.randomjumpscare.client.RandomjumpscareDataGenerator"
     ],
     "client": [
-      "foxx.venson.foxyjumpscare.client.FoxyjumpscareClient"
+      "foxx.venson.randomjumpscare.client.RandomjumpscareClient"
     ],
     "main": [
-      "foxx.venson.foxyjumpscare.Foxyjumpscare"
+      "foxx.venson.randomjumpscare.Randomjumpscare"
     ]
   },
   "mixins": [
-    "foxyjumpscare.mixins.json",
+    "randomjumpscare.mixins.json",
     {
-      "config": "foxyjumpscare.client.mixins.json",
+      "config": "randomjumpscare.client.mixins.json",
       "environment": "client"
     }
   ],

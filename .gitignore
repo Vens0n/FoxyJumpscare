@@ -1,5 +1,12 @@
-# Project exclude paths
 /.gradle/
+/.idea/
+/.kotlin/
+/run/
 /build/
-/build/classes/kotlin/client/
-/build/classes/kotlin/main/
+/out/
+*.iml
+*.class
+*.log
+local.properties
+.DS_Store
+Thumbs.db
